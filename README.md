@@ -13,7 +13,7 @@
 [![License](https://img.shields.io/badge/license-MIT-green?style=flat-square)](LICENSE)
 [![Single Binary](https://img.shields.io/badge/output-single%20binary-blue?style=flat-square)](#)
 <!-- CROSS_RUNTIME_BADGE_START -->
-[![Bun/Node parity](https://img.shields.io/badge/Bun%2FNode%20parity-90%25-green?style=flat-square)](the spec removed 2026-08-03 (see git history))
+[![Bun/Node parity](https://img.shields.io/badge/Bun%2FNode%20parity-90.1%25-green?style=flat-square)](the spec removed 2026-08-03 (see git history))
 <!-- CROSS_RUNTIME_BADGE_END -->
 <!-- CSS_PARITY_BADGE_START -->
 [![CSS vs Chrome](https://img.shields.io/badge/CSS%20vs%20Chrome-99.9%25-brightgreen?style=flat-square)](tests/css/README.md)
@@ -27,21 +27,21 @@
 JS spec compatibility validated against **Bun** and **Node** over 1528 standalone TS fixtures.
 
 ```
-[▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱] 90%   1369/1521 fixtures passing
+[▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▰▱▱] 90.1%   1368/1519 fixtures passing
 ```
 
 | Metric | Value |
 |---|---|
-| **Parity** | **90%** (1369/1521) |
-| ✅ RTS = Bun = Node | 1369 |
-| ❌ RTS diverges | 111 |
+| **Parity** | **90.1%** (1368/1519) |
+| ✅ RTS = Bun = Node | 1368 |
+| ❌ RTS diverges | 110 |
 | 💥 RTS runtime error | 41 |
-| 🛠️  **Left to fix** | **152** |
-| ⚠️ Bun ≠ Node (skip) | 6 |
+| 🛠️  **Left to fix** | **151** |
+| ⚠️ Bun ≠ Node (skip) | 8 |
 | 🚫 Rejected (RTS-only) | 0 |
 | 📦 Total fixtures | 1528 |
 
-_Updated: 2026-12-07 — [how to add a fixture](the spec removed 2026-08-03 (see git history))_
+_Updated: 2026-12-21 — [how to add a fixture](the spec removed 2026-08-03 (see git history))_
 
 <!-- CROSS_RUNTIME_STATS_END -->
 

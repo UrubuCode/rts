@@ -233,6 +233,15 @@
       "total": 1528,
       "rts_diverge": 111,
       "errors": 41
+    },
+    {
+      "date": "2026-12-21",
+      "pct": 90.1,
+      "pass": 1368,
+      "total_valid": 1519,
+      "total": 1528,
+      "rts_diverge": 110,
+      "errors": 41
     }
   ]
 }
